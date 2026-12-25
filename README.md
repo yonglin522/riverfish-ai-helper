@@ -6,6 +6,8 @@
 
 📺 Demo 影片：https://youtu.be/L4Ln_EGnR3s
 
+💬 LINE 加好友：@572gudiw（https://line.me/R/ti/p/@572gudiw）
+
 老闆只要用 LINE：發文、拍送貨單記帳、看週報、挑每月時令食材。
 
 ## 說明
