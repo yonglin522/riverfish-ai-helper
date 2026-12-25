@@ -4,6 +4,8 @@
 
 👉 線上試玩：https://yonglin522.github.io/riverfish-ai-helper/
 
+📺 Demo 影片：https://youtu.be/L4Ln_EGnR3s
+
 老闆只要用 LINE：發文、拍送貨單記帳、看週報、挑每月時令食材。
 
 ## 說明
